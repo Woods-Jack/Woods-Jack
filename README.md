@@ -23,9 +23,7 @@ Currently at [Novabook](https://novabook.co.uk), where I lead a team of engineer
 
 ### A little about me
 
-Before becoming a software engineer, I studied Mechanical Engineering at the University of Bath. Outside of engineering, I'm interested in theatre, Formula 1, speciality coffee and travel.
-
-Most of my day-to-day engineering work lives in private repositories, but this is where I share personal projects and technical experiments.
+Before becoming a software engineer, I studied Mechanical Engineering at the University of Bath. Outside of engineering, I'm interested in theatre, Formula 1, and travel.
 
 ### Find me elsewhere
 
